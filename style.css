@@ -1,0 +1,28 @@
+* {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: rgb(254, 218, 184);
+}
+.title {
+  color: orange;
+}
+.para {
+  color: purple;
+}
+table {
+  border: 2px solid green;
+  border-collapse: collapse;
+  margin: 30px auto;
+  width: 75%;
+}
+th,
+td {
+  border: 1px solid green;
+  padding: 7px;
+}
+th {
+  background-color: greenyellow;
+}
+footer {
+  color: green;
+}
